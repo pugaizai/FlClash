@@ -115,9 +115,9 @@ const appIconExtent = 52.0;
 
 const renderThrottleDuration = Duration(milliseconds: 300);
 const defaultUpdateDuration = Duration(days: 1);
-const MMDB = 'GEOIP.metadb';
-const ASN = 'ASN.mmdb';
-const GEOSITE = 'GEOSITE.dat';
+const MMDB = 'geoip.metadb';
+const ASN = 'GeoLite2-ASN.mmdb';
+const GEOSITE = 'geosite.dat';
 
 final double kHeaderHeight = getWindowHeaderHeight(
   isDesktop: system.isDesktop,
