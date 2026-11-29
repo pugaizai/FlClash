@@ -63,9 +63,10 @@ extension type CoreController._(CoreHandlerInterface _interface)
           await app.extractAsset(asset, geoFile.path);
           continue;
         }
-        final data = await rootBundle.load(asset);
-        final List<int> bytes = data.buffer.asUint8List();
-        await geoFile.writeAsBytes(bytes, flush: true);
+        final data = await File(
+          '/usr/share/mihomo-rules-dat/$geoFileName',
+        ).readAsBytes();
+        await geoFile.writeAsBytes(data, flush: true);
       }
     } catch (e) {
       commonPrint.log(
